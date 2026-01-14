@@ -1,0 +1,152 @@
+/* Variables et réinitialisation */
+:root{
+    --color-font-principal:  hsl(24, 5%, 18%);
+    --color-title: hsl(14, 45%, 36%);
+    --color-title-secondary: hsl(332, 51%, 32%);
+    --color-background-principal: hsl(330, 100%, 94%) ;
+    --color-background-contenair: hsl(330, 100%, 98%);
+    --color-table:hsl(30, 10%, 34%);
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-background-principal);
+    font-family: "Outfit" , serif;
+}
+/* style de contenair en version desktop*/
+.contenair{
+    width: 40%;
+    padding: 30px;
+    margin:50px 400px;
+    background-color: var(--color-background-contenair);
+    border-radius: 15px;
+}
+/*Image principale de la recette */
+img{
+    width :96%;
+    border-radius: 10px;
+    margin :10px;
+}
+h1{
+   font-family: "Outfit" , sans-serif;
+   font-weight: 400;
+   color: var(--color-font-principal);
+   font-size: 30px;
+   word-spacing: 10;
+}
+/* Paragraphe de description*/
+.p1{
+    margin-left: 10px;
+    text-align: justify;
+}
+h2{
+   font-family: "Outfit" , sans-serif;
+   color: var(--color-title-secondary);
+   font-size: 16px;
+   word-spacing: 10;
+   padding: 10px;
+}
+/* Section du temps de préparation*/
+.time{
+    background-color: hsla(329, 57%, 86%, 0.5);
+    border-radius: 5px;
+    margin: 20px;
+    padding: 5px;
+    width: 90%;
+
+}
+.time li{
+    padding: 5px;
+    margin: 5px;
+    font-weight: 200;
+}
+ .time li::marker { color:var(--color-title-secondary); }
+span{
+    font-weight: 600; 
+}
+/* Titre de la section ingrédients*/
+.title{
+ font-weight: 800; 
+ color: var(--color-title);  
+ margin: 10px ;
+}
+  
+/*Liste des ingrédients*/
+.list2 li{
+    padding: 10px ;
+}
+.list2 li::marker { 
+    margin: 0 40px;
+    color:var(--color-title); 
+}
+/*Liste ordonnée (étapes de préparation)*/
+ol li{
+    padding:0 20px ; 
+}
+ol li::marker{
+  
+    color:var(--color-title) ;
+    font-weight: 600;
+}
+/*Tableau des valeurs */
+table {
+    width: 90%;
+    text-align: left;
+     border-collapse: collapse;
+     margin: 10px;
+     margin-bottom: 10px;
+
+}
+   tr {
+    border-bottom: 1px solid grey;
+    padding: 30px;
+    
+}
+.num{
+    color:var(--color-title) ;
+    font-weight: 600;}
+    /* footer*/
+.attribution{
+font-size: 10px;
+text-align: center;
+margin: 0 auto;
+margin-left: 180px;
+a{
+    text-decoration: none;
+    color: black;
+    font-style: italic;
+    font-weight: 800;
+}
+
+    }
+/* style de code en mode mobile */
+@media only screen and (max-width: 375px) {
+body {
+    
+   visibility: hidden;
+}
+.contenair{
+    visibility: visible;
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit" , serif;
+    display: block;
+    flex-direction: row;
+    width: 100%;
+    padding-bottom: 30px;
+    background-color: var(--color-background-contenair);
+    border-radius: 5px;  
+    position: relative;
+
+}
+    img{
+        margin-top:0px;
+        margin-right: 0px;
+        margin-left: 0px;
+        margin-bottom: 20px; ;
+        width:98% ;
+    }
+    
+}

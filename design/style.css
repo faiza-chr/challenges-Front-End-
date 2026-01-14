@@ -1,0 +1,118 @@
+/*@media only screen and (min-width: 345px) {*/
+body {
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+    font-family: "Outfit" , serif;
+}
+.c{
+    width: 40%;
+    padding: 30px;
+    margin:50px 400px;
+    background-color: rgb(248, 248, 248);
+    border-radius: 5px;
+}
+img{
+    width :96%;
+    border-radius: 10px;
+    margin :10px;
+}
+h1{
+   font-family: "Outfit" , sans-serif;
+   font-weight: 400;
+   color: rgb(26, 26, 26);
+   font-size: 30px;
+   word-spacing: 10;
+}
+.p1{
+    margin-left: 10px;
+    text-align: justify;
+}
+h2{
+   font-family: "Outfit" , sans-serif;
+   color: hsl(332, 51%, 32%);
+   font-size: 18px;
+   word-spacing: 10;
+   padding: 10px;
+}
+.time{
+    background-color: hsl(330, 100%, 98%,0.5);
+    border-radius: 5px;
+    margin: 20px;
+    padding: 5px;
+    width: 90%;
+
+}
+.time li{
+    padding: 5px;
+    margin: 5px;
+    font-weight: 200;
+}
+ .time li::marker { color:hsl(332, 51%, 32%); }
+span{
+    font-weight: 600; 
+}
+.title{
+ font-weight: 800; 
+ color: hsl(14, 45%, 36%) ;  
+ margin: 10px ;
+}
+.list2 li{
+    padding: 10px ;
+}
+.list2 li::marker { 
+    margin: 0 40px;
+    color:hsl(14, 45%, 36%); 
+}
+ol li{
+    padding:0 20px ; 
+}
+ol li::marker{
+  
+    color:hsl(14, 45%, 36%) ;
+    font-weight: 600;
+}
+table {
+    width: 90%;
+    text-align: left;
+     border-collapse: collapse;
+     margin: 10px;
+     margin-bottom: 10px;
+
+}
+   tr {
+    border-bottom: 1px solid grey;
+    padding: 30px;
+    
+}
+.num{
+    color:hsl(14, 45%, 36%) ;
+    font-weight: 600;}
+
+@media only screen and (max-width: 375px) {
+body {
+    
+   visibility: hidden;
+}
+.c{
+    visibility: visible;
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit" , serif;
+    display: block;
+    flex-direction: row;
+    width: 100%;
+    padding-bottom: 30px;
+    background-color: rgb(248, 248, 248);
+    border-radius: 5px;  
+    position: relative;
+
+}
+    img{
+        margin-top:0px;
+        margin-right: 0px;
+        margin-left: 0px;
+        margin-bottom: 20px; ;
+        width:98% ;
+    }
+}
